@@ -1,0 +1,5 @@
+C:\Users\user\Desktop\C#\BusTicket\BusTicket\BusTicket\bin\BusTicket.dll
+C:\Users\user\Desktop\C#\BusTicket\BusTicket\BusTicket\bin\BusTicket.pdb
+C:\Users\user\Desktop\C#\BusTicket\BusTicket\BusTicket\obj\Debug\BusTicket.csprojResolveAssemblyReference.cache
+C:\Users\user\Desktop\C#\BusTicket\BusTicket\BusTicket\obj\Debug\BusTicket.dll
+C:\Users\user\Desktop\C#\BusTicket\BusTicket\BusTicket\obj\Debug\BusTicket.pdb

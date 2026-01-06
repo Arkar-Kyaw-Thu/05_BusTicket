@@ -1,0 +1,119 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="adminFormat.master.cs" Inherits="BusTicket.adminFormat" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <style>
+        #ContentPlaceHolder2_GridView1 {
+            border:1px solid black;
+            box-shadow:3px 5px 10px grey;
+        }
+
+        #ContentPlaceHolder2_GridView1 tr{
+            height:40px;
+        }
+
+        #editPanel tr{
+            height:30px;
+        }
+
+
+    </style>
+    <link href="Style.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <nav>
+        <div class="logo-name">
+            <div class="logo-image">
+                
+            </div>
+
+            <span class="logo_name">Admin</span>
+        </div>
+
+        <div class="menu-items">
+            <ul class="nav-links">
+                <li>
+                    <a href="adminDashboard.aspx">
+                        <i class="uil uil-estate"></i>
+                        <span class="link-name">Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="BusInfo.aspx">
+                        <i class="uil uil-files-landscapes"></i>
+                        <span class="link-name">Bus</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="routeInfo.aspx">
+                        <i class="uil uil-chart"></i>
+                        <span class="link-name">Route</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="passengerInfo.aspx">
+                        <i class="uil uil-thumbs-up"></i>
+                        <span class="link-name">Passenger</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="bookingForm.aspx">
+                        <i class="uil uil-comments"></i>
+                        <span class="link-name">Booking</span>
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="logout-mode">
+                <li>
+                    <a href="adminLogout.aspx">
+                        <i class="uil uil-signout"></i>
+                        <span class="link-name">Logout</span>
+                    </a>
+                </li>
+
+                <li class="mode">
+                    <a href="#">
+                        <i class="uil uil-moon"></i>
+                        <span class="link-name">Dark Mode</span>
+                    </a>
+
+                    <div class="mode-toggle">
+                        <span class="switch"></span>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="dashboard">
+        <div class="top">
+            <i class="uil uil-bars sidebar-toggle"></i>
+
+            <!--<div class="search-box">
+                <i class="uil uil-search"></i>
+                <input type="text" placeholder="Search here...">
+            </div>
+
+            <img src="cmale default.webp" alt="">-->
+        </div>
+
+        <div class="dash-content">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+        
+            </asp:ContentPlaceHolder>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    </form>
+</body>
+</html>
